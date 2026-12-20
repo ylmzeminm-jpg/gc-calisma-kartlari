@@ -5,6 +5,14 @@
 <title>Genel Cerrahi Çalışma Kartları</title>
 <meta name="claude:search" content="Genel cerrahi çalışma kartları: 406 soru-cevap flashcard: karaciğer ve safra yolları, GÖRH ve hiatal herni, mide, travma ve transfüzyon, paratiroid, meme hastalıkları ve meme kanseri, kolorektal, anorektal, pankreas, akut karın, apandisit, peritonit/septik şok, tiroid, vasküler cerrahi, akut arter, VTE ve lenfödem. Kolorektal polipler, intestinal obstrüksiyon, kolorektal anatomi, kolorektal kanser, kolonun benign hastalıkları ve anorektal hastalıklar. Kartı çevir, bildim/tekrar işaretle, karıştır. Quizlet tarzı tıp çalışma aracı.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0f9688">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="GC Kartlar">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icon-192.png">
 <style>
 :root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f4f6fa;--sf:#fff;--tx:#1b2a4a;--mu:#6b7690;--ac:#0f9688;--ac2:#1b3a5e;--bd:#dfe4ee;--ok:#1d9a5b;--no:#d4503f}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f1624;--sf:#182236;--tx:#e8edf7;--mu:#97a3bd;--ac:#2cc4b3;--ac2:#7fa8dc;--bd:#2a3752;--ok:#3ec585;--no:#f0735f}}
@@ -1198,5 +1206,6 @@ $("yes").onclick=()=>mk(true);$("no").onclick=()=>mk(false);
 document.onkeydown=e=>{if(e.key==="ArrowRight")go(1);else if(e.key==="ArrowLeft")go(-1);else if(e.key===" "){e.preventDefault();flip=!flip;render()}};
 build();
 </script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',()=>{navigator.serviceWorker.register('sw.js').catch(()=>{})})}</script>
 </body>
 </html>
